@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T20:59:40.606Z",
+  "lastUpdated": "2026-12-31T23:56:06.165Z",
   "channelTitle": "TV9 Telugu Live",
   "channelUrl": "https://www.youtube.com/@TV9TeluguLive",
   "channelId": "UCPXTXMecYqnRKNdqdVOGSFg",
@@ -27,7 +27,7 @@
       "videoId": "9H7LXUAspZM",
       "url": "https://www.youtube.com/watch?v=9H7LXUAspZM",
       "thumbnail": "https://i3.ytimg.com/vi/9H7LXUAspZM/hqdefault.jpg",
-      "relativeTime": "6h ago",
+      "relativeTime": "9h ago",
       "channelTitle": "TV9 Telugu Live",
       "isExactMatch": true,
       "publishedAt": "2026-12-31T14:30:00.000Z"
@@ -37,17 +37,27 @@
       "videoId": "Rs1dni7mEw8",
       "url": "https://www.youtube.com/watch?v=Rs1dni7mEw8",
       "thumbnail": "https://i3.ytimg.com/vi/Rs1dni7mEw8/hqdefault.jpg",
-      "relativeTime": "10h ago",
+      "relativeTime": "13h ago",
       "channelTitle": "TV9 Telugu Live",
       "isExactMatch": true,
       "publishedAt": "2026-12-31T10:30:00.000Z"
+    },
+    {
+      "title": "4 Minutes 24 Headlines | 3 PM | 31-12-2026 - TV9",
+      "videoId": "agNtyaXniXQ",
+      "url": "https://www.youtube.com/watch?v=agNtyaXniXQ",
+      "thumbnail": "https://i3.ytimg.com/vi/agNtyaXniXQ/hqdefault.jpg",
+      "relativeTime": "13h ago",
+      "channelTitle": "TV9 Telugu Live",
+      "isExactMatch": true,
+      "publishedAt": "2026-12-31T09:30:00.000Z"
     },
     {
       "title": "4 Minutes 24 Headlines | 2PM | 31-12-2026 - TV9",
       "videoId": "e_TVc6ClyIs",
       "url": "https://www.youtube.com/watch?v=e_TVc6ClyIs",
       "thumbnail": "https://i3.ytimg.com/vi/e_TVc6ClyIs/hqdefault.jpg",
-      "relativeTime": "11h ago",
+      "relativeTime": "14h ago",
       "channelTitle": "TV9 Telugu Live",
       "isExactMatch": true,
       "publishedAt": "2026-12-31T08:30:00.000Z"
@@ -57,40 +67,30 @@
       "videoId": "Xm2pXbXu9MA",
       "url": "https://www.youtube.com/watch?v=Xm2pXbXu9MA",
       "thumbnail": "https://i3.ytimg.com/vi/Xm2pXbXu9MA/hqdefault.jpg",
-      "relativeTime": "13h ago",
+      "relativeTime": "16h ago",
       "channelTitle": "TV9 Telugu Live",
       "isExactMatch": true,
       "publishedAt": "2026-12-31T07:30:00.000Z"
     },
     {
-      "title": "4 Minutes 24 Headlines | 12 PM | 31-12-2026 - TV9",
-      "videoId": "3TWHvwCkCj4",
-      "url": "https://www.youtube.com/watch?v=3TWHvwCkCj4",
-      "thumbnail": "https://i3.ytimg.com/vi/3TWHvwCkCj4/hqdefault.jpg",
-      "relativeTime": "14h ago",
+      "title": "4 Minutes 24 Headlines | 11 AM | 31-12-2026 - TV9",
+      "videoId": "uheyiAuBQk4",
+      "url": "https://www.youtube.com/watch?v=uheyiAuBQk4",
+      "thumbnail": "https://i3.ytimg.com/vi/uheyiAuBQk4/hqdefault.jpg",
+      "relativeTime": "18h ago",
       "channelTitle": "TV9 Telugu Live",
       "isExactMatch": true,
-      "publishedAt": "2026-12-31T06:30:00.000Z"
+      "publishedAt": "2026-12-31T05:30:00.000Z"
     },
     {
       "title": "4 Minutes 24 Headlines | 10 AM | 31-12-2026 - TV9",
       "videoId": "zg0U-5Fh1jM",
       "url": "https://www.youtube.com/watch?v=zg0U-5Fh1jM",
       "thumbnail": "https://i3.ytimg.com/vi/zg0U-5Fh1jM/hqdefault.jpg",
-      "relativeTime": "16h ago",
-      "channelTitle": "TV9 Telugu Live",
-      "isExactMatch": true,
-      "publishedAt": "2026-12-31T04:30:00.000Z"
-    },
-    {
-      "title": "4 Minutes 24 Headlines | 7 AM | 31-12-2026 - TV9",
-      "videoId": "Ku8KTlWaZ3Q",
-      "url": "https://www.youtube.com/watch?v=Ku8KTlWaZ3Q",
-      "thumbnail": "https://i3.ytimg.com/vi/Ku8KTlWaZ3Q/hqdefault.jpg",
       "relativeTime": "19h ago",
       "channelTitle": "TV9 Telugu Live",
       "isExactMatch": true,
-      "publishedAt": "2026-12-31T01:30:00.000Z"
+      "publishedAt": "2026-12-31T04:30:00.000Z"
     }
   ]
 }
